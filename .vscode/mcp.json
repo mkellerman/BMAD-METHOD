@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "bmad": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["src/mcp/server.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "BMAD_BUNDLE_ROOT": "${workspaceFolder}/web-bundles",
+        "MCP_DEBUG": "1"
+      }
+    }
+  }
+}

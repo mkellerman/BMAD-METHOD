@@ -106,6 +106,26 @@ export default [
     },
   },
 
+  // MCP server uses ES modules
+  {
+    files: ['src/mcp/**/*.js'],
+    languageOptions: {
+      sourceType: 'module',
+      ecmaVersion: 'latest',
+    },
+    rules: {
+      'n/no-unpublished-import': 'off',
+      'n/no-extraneous-import': 'off',
+      'n/hashbang': 'off',
+      'n/no-process-exit': 'off',
+      'unicorn/no-process-exit': 'off',
+      'unicorn/prefer-top-level-await': 'off',
+      'unicorn/no-array-reduce': 'off',
+      'unicorn/prefer-ternary': 'off',
+      'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
+    },
+  },
+
   // ESLint config file should not be checked for publish-related Node rules
   {
     files: ['eslint.config.mjs'],
